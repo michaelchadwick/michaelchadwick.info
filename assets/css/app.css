@@ -470,6 +470,14 @@ details:not(:open):hover {
   text-decoration: underline;
 }
 
+details.milestone {
+  margin: 0.5rem;
+
+  &:last-of-type {
+    margin-bottom: 1.5rem;
+  }
+}
+
 details.audio-plugin-section {
   padding: 0.1rem;
 
