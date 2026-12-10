@@ -36,7 +36,9 @@ Over time, one begins to realize they vibe with certain things.
   <section class="list sub">
     <h5>Visual</h5>
     <ul>
+      <li><a href="https://adelfaure.net">Adel Faure</a>
       <li><a href="https://dwdesign.tumblr.com">Kilian Eng</a></li>
+      <li><a href="https://rothko.joonas.wtf">Mark Rothko</a></li>
     </ul>
   </section>
 
