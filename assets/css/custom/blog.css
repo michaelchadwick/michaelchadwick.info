@@ -58,6 +58,10 @@ p {
   margin-bottom: 10px;
 }
 
+figure {
+  margin-bottom: 0;
+}
+
 hr {
   background-color: var(--hr-color);
   border: none;
